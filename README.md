@@ -1,23 +1,106 @@
-<<<<<<< HEAD
-# React + Vite
+# Library Management System - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Library Management System frontend built using React and Vite.
 
-Currently, two official plugins are available:
+This application allows users to browse books, search books, borrow books, manage borrow records, and provides an admin dashboard for managing the library inventory.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The frontend communicates securely with the Spring Boot backend using REST APIs and JWT Authentication.
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+# What This Application Does
 
-Note: This will impact Vite dev & build performances.
+The Library Management System is a full-stack web application where:
 
-## Expanding the ESLint configuration
+## Users Can
+- Register/Login securely
+- Browse available books
+- Search books by title
+- Borrow books
+- View borrowed books
+- Experience modern dark/light theme UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# lib02-frontend
-LMS
->>>>>>> a1ffd58a460e08ff2ff27c537a4f6e4da80ffd0e
+---
+
+## Admin Can
+- Access admin dashboard
+- Add new books
+- Manage library inventory
+- Add book cover images
+- Manage available copies
+
+---
+
+# Features
+
+## Authentication
+- JWT Login System
+- Secure Protected Routes
+- Role-based Access (USER / ADMIN)
+
+---
+
+## User Features
+- Book browsing
+- Search functionality
+- Borrow system
+- Borrow records
+
+---
+
+## UI Features
+- Dark / Light Mode Toggle
+- Smooth Animations
+- Responsive Design
+- Premium Hover Effects
+- Modern Navbar
+- Dynamic Theme Persistence
+
+---
+
+# Tech Stack
+
+## Frontend
+- React.js
+- Vite
+- React Router DOM
+- Axios
+- CSS
+
+---
+
+## Backend
+- Spring Boot
+- Spring Security
+- JWT Authentication
+- MySQL
+- Hibernate
+- Maven
+
+---
+
+# Project Structure
+
+```bash
+src
+│
+├── api
+│   └── axios.js
+│
+├── components
+│   ├── Navbar.jsx
+│   └── ProtectedRoute.jsx
+│
+├── context
+│   └── AuthContext.jsx
+│
+├── pages
+│   ├── Login.jsx
+│   ├── Register.jsx
+│   ├── Books.jsx
+│   ├── MyBorrows.jsx
+│   └── AdminBooks.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
